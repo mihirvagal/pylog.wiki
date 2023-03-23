@@ -1,4 +1,4 @@
-# Pylog Developer Documentation
+# Pylog developer documentation
 
 Pylog is a simple keylogger written in Python that captures and logs every keystroke typed on the keyboard. This documentation will provide a detailed explanation of the Pylog architecture and implementation.
 
