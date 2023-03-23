@@ -15,7 +15,7 @@ $ sudo pacman -S git           # Arch
 ```
 For Windows
 ```powershell
-winget install --id Git.Git -e --source winget  # only for Windows 10 or above
+>> winget install --id Git.Git -e --source winget  # only for Windows 10 or above
 ```
 
 After doing that, clone the repository to the designated directory on your system by running the following command:
