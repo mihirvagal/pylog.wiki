@@ -4,7 +4,21 @@ Pylog is a simple keylogger written in Python that captures and logs every keyst
 
 # Getting started
 
-Firstly, clone the repository to your system by running the following command in your terminal or command prompt:
+Firstly, create a fresh directory on your computer wherein you are planning to install Pylog. After that, make sure [Git](https://git-scm.com/) is installed on your system. You can either manually install it by clicking on the hyperlink, or open your terminal <sup name="source">[[1]](#expanded)</sup> and run the following command:
+
+For macOS or Linux distros:
+```bash
+$ brew install git             # macOS
+$ sudo apt-get install git     # Ubuntu
+$ sudo yum install git         # Fedora
+$ sudo pacman -S git           # Arch
+```
+For Windows
+```powershell
+winget install --id Git.Git -e --source winget  # only for Windows 10 or above
+```
+
+After doing that, clone the repository to the designated directory on your system by running the following command:
 ```bash
 git clone https://github.com/mihirvagal/pylog.git
 ```
@@ -25,3 +39,5 @@ Once Pylog is running, it will capture and log every keystroke typed on the keyb
 
 This keylogger is intended for educational or monitoring purposes only. Do not use it for malicious purposes. The author is not responsible for any misuse of this program.
 
+***
+<a name="expanded">[1](#source)</a>: Here, "terminal" means either the terminal on macOS or GNU/Linux, or the command prompt or Powershell on Windows.
